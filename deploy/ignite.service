@@ -1,0 +1,33 @@
+[Unit]
+Description=Ignite
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ignite
+Group=ignite
+WorkingDirectory=/opt/ignite/current
+EnvironmentFile=/etc/ignite/ignite.env
+Environment=APP_ENV=production DATA_DIR=/var/lib/ignite
+ExecStart=/opt/nodejs/bin/node server/index.js
+Restart=on-failure
+RestartSec=5
+MemoryMax=1G
+TasksMax=256
+UMask=0077
+NoNewPrivileges=true
+CapabilityBoundingSet=
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/ignite
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictSUIDSGID=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,15 @@
+# Keys built at run time (scripts/check-locales.mjs cannot see them). A line ending in * covers every key with that prefix.
+landing.slide.*
+landing.feature.*
+landing.data.*
+landing.phase.*
+sync.help.*
+errors.ai.*
+category.*
+# server/account-mail.js: the emails about an account
+mail.verify.*
+mail.reset.*
+mail.exists.*
+mail.btn.*
+# server/checkin.js: what moved the score
+mail.checkin.moved.*

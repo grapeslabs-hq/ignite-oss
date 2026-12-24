@@ -1,0 +1,5 @@
+#!/bin/sh
+# Manage accounts on the server: sudo ignite-cli users (server/cli.js lists the commands).
+cd / || exit 1
+exec runuser -u ignite -- env IGNITE_ENV_FILE=/etc/ignite/ignite.env DATA_DIR=/var/lib/ignite APP_ENV=production \
+  /opt/nodejs/bin/node /opt/ignite/current/server/cli.js "$@"

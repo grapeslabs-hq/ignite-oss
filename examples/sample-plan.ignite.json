@@ -1,0 +1,535 @@
+{
+  "format": "ignite-plan",
+  "version": 1,
+  "exportedAt": "2026-11-26T14:29:35.373Z",
+  "workspace": {
+    "version": 1,
+    "scenarios": [
+      {
+        "id": "sample-family",
+        "name": "Sample · Family of four, retire at 43",
+        "description": "Fictional test data: a Singapore couple (born 1984) stopping full-time work at end 2027, with school fees, a rental property, recurring and one-off taxes, and late-life CPF payouts.",
+        "color": "#e76624",
+        "parentId": null,
+        "createdAt": 1795703375373,
+        "assumptions": {
+          "startDate": "2027-01",
+          "startAssets": 3400000,
+          "birthYear": 1984,
+          "horizonAge": 95,
+          "inflation": 0.025,
+          "returnRate": 0.055,
+          "volatility": 0.12,
+          "swr": 0.035,
+          "compounding": "monthly",
+          "baseCurrency": "SGD",
+          "usdPerSgd": 0.77
+        },
+        "flows": {
+          "items": [
+            {
+              "id": "f-1",
+              "name": "Mortgage (until paid off)",
+              "category": "Housing",
+              "kind": "expense",
+              "amount": 4200,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": false,
+              "end": "2041-06"
+            },
+            {
+              "id": "f-2",
+              "name": "Condo maintenance fees",
+              "category": "Housing",
+              "kind": "expense",
+              "amount": 450,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-3",
+              "name": "Utilities & internet",
+              "category": "Housing",
+              "kind": "expense",
+              "amount": 320,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-4",
+              "name": "Domestic helper (until kids are older)",
+              "category": "Housing",
+              "kind": "expense",
+              "amount": 1150,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true,
+              "end": "2036-12"
+            },
+            {
+              "id": "f-5",
+              "name": "Groceries",
+              "category": "Food",
+              "kind": "expense",
+              "amount": 1600,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-6",
+              "name": "Dining out",
+              "category": "Food",
+              "kind": "expense",
+              "amount": 900,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-7",
+              "name": "Family holidays (2 long trips)",
+              "category": "Travel",
+              "kind": "expense",
+              "amount": 22000,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-8",
+              "name": "Weekend getaways",
+              "category": "Travel",
+              "kind": "expense",
+              "amount": 6000,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-9",
+              "name": "Car running costs (petrol, ERP, parking)",
+              "category": "Transport",
+              "kind": "expense",
+              "amount": 850,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true,
+              "end": "2034-12"
+            },
+            {
+              "id": "f-10",
+              "name": "Rides & public transport",
+              "category": "Transport",
+              "kind": "expense",
+              "amount": 250,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-11",
+              "name": "Health & life insurance premiums",
+              "category": "Health",
+              "kind": "expense",
+              "amount": 7800,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-12",
+              "name": "Gym & sports",
+              "category": "Health",
+              "kind": "expense",
+              "amount": 280,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-13",
+              "name": "Phones, laptops & gadgets",
+              "category": "Tech",
+              "kind": "expense",
+              "amount": 4000,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-14",
+              "name": "Subscriptions & cloud",
+              "category": "Tech",
+              "kind": "expense",
+              "amount": 120,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-15",
+              "name": "Clothes",
+              "category": "Lifestyle",
+              "kind": "expense",
+              "amount": 350,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-16",
+              "name": "Gifts & family support",
+              "category": "Lifestyle",
+              "kind": "expense",
+              "amount": 6000,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-17",
+              "name": "Hobbies & books",
+              "category": "Lifestyle",
+              "kind": "expense",
+              "amount": 200,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-18",
+              "name": "International school fees (2 kids)",
+              "category": "Other",
+              "kind": "expense",
+              "amount": 6800,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true,
+              "start": "2027-01",
+              "end": "2038-06"
+            },
+            {
+              "id": "f-19",
+              "name": "Kids’ activities & tuition",
+              "category": "Other",
+              "kind": "expense",
+              "amount": 900,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true,
+              "end": "2040-12"
+            },
+            {
+              "id": "f-20",
+              "name": "Everyday miscellaneous",
+              "category": "Misc",
+              "kind": "expense",
+              "amount": 900,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-21",
+              "name": "Unexpected / buffer",
+              "category": "Misc",
+              "kind": "expense",
+              "amount": 400,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-22",
+              "name": "Property tax (home)",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 3800,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-23",
+              "name": "Income tax instalments (GIRO)",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 2600,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": false,
+              "start": "2027-05",
+              "end": "2028-04"
+            },
+            {
+              "id": "f-24",
+              "name": "Property tax (rental unit)",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 2900,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true,
+              "end": "2045-11"
+            },
+            {
+              "id": "f-25",
+              "name": "Tax on rental income",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 4200,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true,
+              "start": "2028-01",
+              "end": "2045-12"
+            },
+            {
+              "id": "f-26",
+              "name": "Salary (net of CPF)",
+              "category": "Income",
+              "kind": "income",
+              "amount": 15500,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": false,
+              "end": "2027-12"
+            },
+            {
+              "id": "f-27",
+              "name": "Spouse part-time consulting",
+              "category": "Income",
+              "kind": "income",
+              "amount": 4500,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true,
+              "start": "2027-01",
+              "end": "2031-12"
+            },
+            {
+              "id": "f-28",
+              "name": "Rental income (investment condo)",
+              "category": "Income",
+              "kind": "income",
+              "amount": 3400,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true,
+              "end": "2045-11"
+            },
+            {
+              "id": "f-29",
+              "name": "US dividend portfolio (outside main pot)",
+              "category": "Income",
+              "kind": "income",
+              "amount": 9000,
+              "frequency": "yearly",
+              "currency": "USD",
+              "indexed": true
+            },
+            {
+              "id": "f-30",
+              "name": "CPF LIFE payout",
+              "category": "Income",
+              "kind": "income",
+              "amount": 1900,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true,
+              "start": "2049-01"
+            },
+            {
+              "id": "f-31",
+              "name": "Spouse CPF LIFE payout",
+              "category": "Income",
+              "kind": "income",
+              "amount": 1300,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true,
+              "start": "2051-01"
+            }
+          ],
+          "removed": []
+        },
+        "oneOffs": {
+          "items": [
+            {
+              "id": "o-32",
+              "name": "Year-end bonus",
+              "category": "Income",
+              "kind": "income",
+              "amount": 48000,
+              "currency": "SGD",
+              "date": "2027-03",
+              "indexed": false
+            },
+            {
+              "id": "o-33",
+              "name": "Final income tax bill (prior year)",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 41000,
+              "currency": "SGD",
+              "date": "2027-04",
+              "indexed": false
+            },
+            {
+              "id": "o-34",
+              "name": "Last RSU vest",
+              "category": "Income",
+              "kind": "income",
+              "amount": 85000,
+              "currency": "USD",
+              "date": "2027-08",
+              "indexed": false
+            },
+            {
+              "id": "o-35",
+              "name": "US withholding & tax on RSU sale",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 19000,
+              "currency": "USD",
+              "date": "2027-09",
+              "indexed": false
+            },
+            {
+              "id": "o-36",
+              "name": "Severance / gardening leave",
+              "category": "Income",
+              "kind": "income",
+              "amount": 60000,
+              "currency": "SGD",
+              "date": "2027-12",
+              "indexed": false
+            },
+            {
+              "id": "o-37",
+              "name": "Income tax bill for final working year",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 34000,
+              "currency": "SGD",
+              "date": "2028-04",
+              "indexed": false
+            },
+            {
+              "id": "o-38",
+              "name": "Car replacement",
+              "category": "Transport",
+              "kind": "expense",
+              "amount": 145000,
+              "currency": "SGD",
+              "date": "2029-03",
+              "indexed": true
+            },
+            {
+              "id": "o-39",
+              "name": "Home renovation",
+              "category": "Housing",
+              "kind": "expense",
+              "amount": 90000,
+              "currency": "SGD",
+              "date": "2032-06",
+              "indexed": true
+            },
+            {
+              "id": "o-40",
+              "name": "Sell the car (no replacement)",
+              "category": "Transport",
+              "kind": "income",
+              "amount": 40000,
+              "currency": "SGD",
+              "date": "2034-12",
+              "indexed": false
+            },
+            {
+              "id": "o-41",
+              "name": "University: first child (deposit + yr 1)",
+              "category": "Other",
+              "kind": "expense",
+              "amount": 70000,
+              "currency": "SGD",
+              "date": "2036-08",
+              "indexed": true
+            },
+            {
+              "id": "o-42",
+              "name": "University: second child (deposit + yr 1)",
+              "category": "Other",
+              "kind": "expense",
+              "amount": 70000,
+              "currency": "SGD",
+              "date": "2038-08",
+              "indexed": true
+            },
+            {
+              "id": "o-43",
+              "name": "Inheritance",
+              "category": "Income",
+              "kind": "income",
+              "amount": 250000,
+              "currency": "SGD",
+              "date": "2040-03",
+              "indexed": false
+            },
+            {
+              "id": "o-44",
+              "name": "Sale of rental condo (net proceeds)",
+              "category": "Income",
+              "kind": "income",
+              "amount": 950000,
+              "currency": "SGD",
+              "date": "2045-11",
+              "indexed": false
+            },
+            {
+              "id": "o-45",
+              "name": "Seller’s stamp duty & agent fees",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 38000,
+              "currency": "SGD",
+              "date": "2045-11",
+              "indexed": false
+            },
+            {
+              "id": "o-46",
+              "name": "Child’s wedding gift",
+              "category": "Lifestyle",
+              "kind": "expense",
+              "amount": 60000,
+              "currency": "SGD",
+              "date": "2052-05",
+              "indexed": true
+            },
+            {
+              "id": "o-47",
+              "name": "Downsize home: equity released",
+              "category": "Income",
+              "kind": "income",
+              "amount": 600000,
+              "currency": "SGD",
+              "date": "2055-06",
+              "indexed": true
+            }
+          ],
+          "removed": []
+        }
+      }
+    ],
+    "activeId": "sample-family",
+    "compareIds": [
+      "sample-family"
+    ],
+    "displayCurrency": "SGD",
+    "realTerms": false,
+    "updatedAt": 1795703375373
+  }
+}

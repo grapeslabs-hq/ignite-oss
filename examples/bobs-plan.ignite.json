@@ -1,0 +1,535 @@
+{
+  "format": "ignite-plan",
+  "version": 1,
+  "exportedAt": "2026-11-26T14:34:42.137Z",
+  "workspace": {
+    "version": 1,
+    "scenarios": [
+      {
+        "id": "bobs-plan",
+        "name": "Bob’s Plan",
+        "description": "Fictional test data: Bob (born 1980) and partner, no kids, renting a house in Singapore. Large investable assets, high spending, planning to age 90.",
+        "color": "#338ced",
+        "parentId": null,
+        "createdAt": 1795703682137,
+        "assumptions": {
+          "startDate": "2027-01",
+          "startAssets": 8200000,
+          "birthYear": 1980,
+          "horizonAge": 90,
+          "inflation": 0.03,
+          "returnRate": 0.045,
+          "volatility": 0.11,
+          "swr": 0.035,
+          "compounding": "yearly",
+          "baseCurrency": "SGD",
+          "usdPerSgd": 0.77
+        },
+        "flows": {
+          "items": [
+            {
+              "id": "f-1",
+              "name": "House rent",
+              "category": "Housing",
+              "kind": "expense",
+              "amount": 7800,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-2",
+              "name": "Utilities & internet",
+              "category": "Housing",
+              "kind": "expense",
+              "amount": 420,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-3",
+              "name": "Part-time cleaner",
+              "category": "Housing",
+              "kind": "expense",
+              "amount": 320,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-4",
+              "name": "Home insurance & repairs",
+              "category": "Housing",
+              "kind": "expense",
+              "amount": 3000,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-5",
+              "name": "Groceries",
+              "category": "Food",
+              "kind": "expense",
+              "amount": 1800,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-6",
+              "name": "Restaurants & bars",
+              "category": "Food",
+              "kind": "expense",
+              "amount": 1400,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-7",
+              "name": "Food delivery & coffee",
+              "category": "Food",
+              "kind": "expense",
+              "amount": 350,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-8",
+              "name": "Long-haul trips (2× business class)",
+              "category": "Travel",
+              "kind": "expense",
+              "amount": 36000,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-9",
+              "name": "Regional weekend trips (4×)",
+              "category": "Travel",
+              "kind": "expense",
+              "amount": 10000,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-10",
+              "name": "Ski week with friends",
+              "category": "Travel",
+              "kind": "expense",
+              "amount": 9000,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true,
+              "end": "2045-12"
+            },
+            {
+              "id": "f-11",
+              "name": "Ride-hailing & taxis",
+              "category": "Transport",
+              "kind": "expense",
+              "amount": 550,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-12",
+              "name": "Car rentals on holiday",
+              "category": "Transport",
+              "kind": "expense",
+              "amount": 2500,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-13",
+              "name": "Private health insurance (both)",
+              "category": "Health",
+              "kind": "expense",
+              "amount": 9600,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-14",
+              "name": "Personal trainer & gym",
+              "category": "Health",
+              "kind": "expense",
+              "amount": 600,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-15",
+              "name": "Wellness, massages, physio",
+              "category": "Health",
+              "kind": "expense",
+              "amount": 250,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-16",
+              "name": "Long-term care top-up premiums",
+              "category": "Health",
+              "kind": "expense",
+              "amount": 4000,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true,
+              "start": "2040-01"
+            },
+            {
+              "id": "f-17",
+              "name": "Laptops, phones, gadgets",
+              "category": "Tech",
+              "kind": "expense",
+              "amount": 4500,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-18",
+              "name": "Software, AI tools & subscriptions",
+              "category": "Tech",
+              "kind": "expense",
+              "amount": 280,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-19",
+              "name": "Clothes",
+              "category": "Lifestyle",
+              "kind": "expense",
+              "amount": 450,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-20",
+              "name": "Gifts & family back home",
+              "category": "Lifestyle",
+              "kind": "expense",
+              "amount": 8000,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-21",
+              "name": "Hobbies: photography, golf, books",
+              "category": "Lifestyle",
+              "kind": "expense",
+              "amount": 500,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-22",
+              "name": "Partner’s pottery studio membership",
+              "category": "Lifestyle",
+              "kind": "expense",
+              "amount": 220,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-23",
+              "name": "Wine club",
+              "category": "Lifestyle",
+              "kind": "expense",
+              "amount": 3000,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-24",
+              "name": "Everyday miscellaneous",
+              "category": "Misc",
+              "kind": "expense",
+              "amount": 1300,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-25",
+              "name": "Unexpected / buffer",
+              "category": "Misc",
+              "kind": "expense",
+              "amount": 500,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-26",
+              "name": "Financial adviser fee (0.3% AUM est.)",
+              "category": "Misc",
+              "kind": "expense",
+              "amount": 24000,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-27",
+              "name": "Overseas tax filing & accountant",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 3500,
+              "frequency": "yearly",
+              "currency": "SGD",
+              "indexed": true
+            },
+            {
+              "id": "f-28",
+              "name": "Withholding tax on US dividends",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 4800,
+              "frequency": "yearly",
+              "currency": "USD",
+              "indexed": true
+            },
+            {
+              "id": "f-29",
+              "name": "Board advisory role",
+              "category": "Income",
+              "kind": "income",
+              "amount": 4000,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": false,
+              "start": "2027-07",
+              "end": "2030-06"
+            },
+            {
+              "id": "f-30",
+              "name": "Partner’s freelance design work",
+              "category": "Income",
+              "kind": "income",
+              "amount": 2500,
+              "frequency": "monthly",
+              "currency": "SGD",
+              "indexed": true,
+              "end": "2032-12"
+            },
+            {
+              "id": "f-31",
+              "name": "Home-country state pension (Bob)",
+              "category": "Income",
+              "kind": "income",
+              "amount": 1600,
+              "frequency": "monthly",
+              "currency": "USD",
+              "indexed": true,
+              "start": "2047-01"
+            },
+            {
+              "id": "f-32",
+              "name": "Home-country state pension (partner)",
+              "category": "Income",
+              "kind": "income",
+              "amount": 1200,
+              "frequency": "monthly",
+              "currency": "USD",
+              "indexed": true,
+              "start": "2049-01"
+            }
+          ],
+          "removed": []
+        },
+        "oneOffs": {
+          "items": [
+            {
+              "id": "o-33",
+              "name": "Final paycheck & unused leave",
+              "category": "Income",
+              "kind": "income",
+              "amount": 52000,
+              "currency": "SGD",
+              "date": "2027-01",
+              "indexed": false
+            },
+            {
+              "id": "o-34",
+              "name": "Last stock vest",
+              "category": "Income",
+              "kind": "income",
+              "amount": 310000,
+              "currency": "USD",
+              "date": "2027-05",
+              "indexed": false
+            },
+            {
+              "id": "o-35",
+              "name": "Tax on last vest",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 72000,
+              "currency": "USD",
+              "date": "2027-06",
+              "indexed": false
+            },
+            {
+              "id": "o-36",
+              "name": "Final year income tax assessment",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 118000,
+              "currency": "SGD",
+              "date": "2027-04",
+              "indexed": false
+            },
+            {
+              "id": "o-37",
+              "name": "Tax on board fees & freelance (final)",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 14000,
+              "currency": "SGD",
+              "date": "2031-04",
+              "indexed": false
+            },
+            {
+              "id": "o-38",
+              "name": "Rental deposit (refundable)",
+              "category": "Housing",
+              "kind": "expense",
+              "amount": 15600,
+              "currency": "SGD",
+              "date": "2027-02",
+              "indexed": false
+            },
+            {
+              "id": "o-39",
+              "name": "Sabbatical: 3 months in South America",
+              "category": "Travel",
+              "kind": "expense",
+              "amount": 60000,
+              "currency": "SGD",
+              "date": "2027-09",
+              "indexed": true
+            },
+            {
+              "id": "o-40",
+              "name": "Wedding & honeymoon",
+              "category": "Lifestyle",
+              "kind": "expense",
+              "amount": 85000,
+              "currency": "SGD",
+              "date": "2028-03",
+              "indexed": true
+            },
+            {
+              "id": "o-41",
+              "name": "Moving to a bigger rental + furniture",
+              "category": "Housing",
+              "kind": "expense",
+              "amount": 40000,
+              "currency": "SGD",
+              "date": "2030-01",
+              "indexed": true
+            },
+            {
+              "id": "o-42",
+              "name": "Help parents with medical costs",
+              "category": "Health",
+              "kind": "expense",
+              "amount": 50000,
+              "currency": "SGD",
+              "date": "2033-06",
+              "indexed": true
+            },
+            {
+              "id": "o-43",
+              "name": "Inheritance (Bob’s side)",
+              "category": "Income",
+              "kind": "income",
+              "amount": 400000,
+              "currency": "SGD",
+              "date": "2038-09",
+              "indexed": false
+            },
+            {
+              "id": "o-44",
+              "name": "Estate & transfer taxes on inheritance",
+              "category": "Taxes",
+              "kind": "expense",
+              "amount": 40000,
+              "currency": "SGD",
+              "date": "2038-12",
+              "indexed": false
+            },
+            {
+              "id": "o-45",
+              "name": "Big 60th birthday trip",
+              "category": "Travel",
+              "kind": "expense",
+              "amount": 45000,
+              "currency": "SGD",
+              "date": "2040-05",
+              "indexed": true
+            },
+            {
+              "id": "o-46",
+              "name": "Partner’s pension lump sum",
+              "category": "Income",
+              "kind": "income",
+              "amount": 120000,
+              "currency": "USD",
+              "date": "2049-01",
+              "indexed": false
+            },
+            {
+              "id": "o-47",
+              "name": "Downsize to a smaller rental (deposit + move)",
+              "category": "Housing",
+              "kind": "expense",
+              "amount": 20000,
+              "currency": "SGD",
+              "date": "2055-01",
+              "indexed": true
+            },
+            {
+              "id": "o-48",
+              "name": "Late-life care reserve",
+              "category": "Health",
+              "kind": "expense",
+              "amount": 150000,
+              "currency": "SGD",
+              "date": "2062-01",
+              "indexed": true
+            }
+          ],
+          "removed": []
+        }
+      }
+    ],
+    "activeId": "bobs-plan",
+    "compareIds": [
+      "bobs-plan"
+    ],
+    "displayCurrency": "SGD",
+    "realTerms": false,
+    "updatedAt": 1795703682137
+  }
+}
